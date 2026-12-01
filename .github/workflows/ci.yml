@@ -40,7 +40,7 @@ jobs:
       - name: 足したファイルの整形
         if: github.event_name == 'pull_request'
         run: bun scripts/format_new.ts --base HEAD^1
-      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
           # uv の版は pyproject.toml の required-version から決まる。uv のキャッシュは使わない（ruff を 1 つ取るだけ）
           enable-cache: false
